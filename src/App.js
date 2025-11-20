@@ -166,7 +166,7 @@ function App() {
     return ( <
         div className = "game-wrapper" >
         <
-        h2 > React Jump Game < /h2> <
+        h2 > Assignment 3 React Jump Game < /h2> <
         p className = "score" > Score: { game.score } < /p>
 
         {
